@@ -1,0 +1,28 @@
+am:
+  replicaCount: 1
+ds_cts:
+  replicaCount: 1
+  extraEnv:
+  - name: OPENDJ_JAVA_HOME
+    value: /opt/java/openjdk
+  - name: JAVA_HOME
+    value: /opt/java/openjdk
+idm:
+  replicaCount: 1
+ds_idrepo:
+  replicaCount: 1
+  extraEnv:
+  - name: OPENDJ_JAVA_HOME
+    value: /opt/java/openjdk
+  - name: JAVA_HOME
+    value: /opt/java/openjdk
+ig:
+  replicaCount: 1
+platform:
+  ingress:
+    hosts:
+    - my-fqdn
+    tls:
+      issuer:
+        kind: ClusterIssuer
+        name: my-cluster-issuer
